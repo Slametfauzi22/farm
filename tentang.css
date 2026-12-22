@@ -1,0 +1,378 @@
+:root {
+    color-scheme: light;
+    --forest: #18372d;
+    --forest-deep: #102a22;
+    --paper: #f7f8f2;
+    --white: #fff;
+    --gold: #c99b3b;
+    --ink: #192720;
+    --muted: #64736a;
+    --line: #d8e0d9;
+    --coral: #b95f45;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1180px;
+    min-height: 82px;
+    padding: 12px 28px;
+    margin: 0 auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--forest);
+    font: 700 19px Georgia, "Times New Roman", serif;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 43px;
+    height: 54px;
+    border: 1px solid #d6bd7a;
+    border-radius: 4px;
+    object-fit: cover;
+    object-position: center 27%;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.site-nav a {
+    color: var(--forest);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 160ms ease, transform 160ms ease;
+}
+
+.site-nav a:hover {
+    transform: translateY(-1px);
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    color: var(--coral);
+}
+
+.about-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    align-items: center;
+    gap: 50px;
+    min-height: 370px;
+    padding: 46px max(28px, calc((100% - 1124px) / 2));
+    background: var(--forest);
+    color: var(--white);
+}
+
+.eyebrow,
+.section-label {
+    margin: 0 0 10px;
+    color: var(--coral);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.eyebrow {
+    color: #e4c477;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1,
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 500;
+}
+
+h1 {
+    max-width: 700px;
+    margin-bottom: 14px;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.08;
+}
+
+.about-hero-copy>p:last-child {
+    max-width: 600px;
+    margin-bottom: 0;
+    color: #d5e0d9;
+}
+
+.about-logo {
+    display: block;
+    width: 100%;
+    max-height: 290px;
+    border: 1px solid rgba(220, 187, 99, .75);
+    object-fit: contain;
+}
+
+main {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.story-section {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 52px;
+    padding: 78px 28px;
+}
+
+.story-year {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: var(--forest);
+}
+
+.story-year span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.story-year strong {
+    font: 500 62px/1 Georgia, "Times New Roman", serif;
+}
+
+.story-copy {
+    max-width: 720px;
+}
+
+h2 {
+    margin-bottom: 16px;
+    color: var(--forest);
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+.story-copy p:not(.section-label) {
+    color: #4d5b52;
+}
+
+.journey-section {
+    padding: 50px 28px 70px;
+    border-top: 1px solid var(--line);
+}
+
+.journey-line {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 32px;
+}
+
+.journey-line>div {
+    position: relative;
+    padding-top: 22px;
+    border-top: 2px solid #cad6cc;
+}
+
+.journey-dot {
+    position: absolute;
+    top: -7px;
+    left: 0;
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--paper);
+    border-radius: 50%;
+    background: var(--coral);
+    box-shadow: 0 0 0 1px var(--coral);
+}
+
+.journey-year {
+    margin-bottom: 5px;
+    color: var(--forest);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.journey-line div>p:last-child {
+    max-width: 390px;
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.customer-section {
+    padding: 44px 28px 58px;
+    border-top: 1px solid var(--line);
+}
+
+.customer-section h2 {
+    max-width: 650px;
+}
+
+.customer-section>p:last-child {
+    max-width: 730px;
+    margin-bottom: 0;
+    color: var(--muted);
+}
+
+.visit-band {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 28px;
+    background: #e7eee7;
+}
+
+.visit-band p {
+    margin-bottom: 0;
+    color: var(--forest);
+    font: 500 23px Georgia, "Times New Roman", serif;
+}
+
+.visit-band a {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+    background: var(--forest);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.visit-band a:hover {
+    background: #285643;
+    box-shadow: 0 5px 14px rgba(16, 42, 34, .18);
+    transform: translateY(-2px);
+}
+
+footer {
+    padding: 20px 24px;
+    background: var(--forest-deep);
+    color: #d5e0d9;
+    text-align: center;
+    font-size: 12px;
+}
+
+@media (max-width: 700px) {
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        padding: 10px 18px 14px;
+    }
+
+    .brand {
+        gap: 8px;
+        font-size: 16px;
+    }
+
+    .brand img {
+        width: 36px;
+        height: 46px;
+    }
+
+    .site-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 6px;
+    }
+
+    .site-nav a {
+        font-size: 11px;
+    }
+
+    .about-hero {
+        grid-template-columns: minmax(0, 1fr) 120px;
+        gap: 20px;
+        min-height: 300px;
+        padding: 34px 20px;
+    }
+
+    .about-logo {
+        max-height: 190px;
+    }
+
+    .story-section {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 50px 20px;
+    }
+
+    .story-year strong {
+        font-size: 48px;
+    }
+
+    .journey-section,
+    .customer-section {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .journey-line {
+        gap: 20px;
+    }
+
+    .visit-band {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 430px) {
+    .about-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .about-logo {
+        width: 120px;
+        justify-self: end;
+    }
+
+    .journey-line {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation: none !important;
+    }
+}
