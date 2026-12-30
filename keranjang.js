@@ -109,6 +109,7 @@ function buildReceiptMessage() {
         "STRUK PEMESANAN",
         separator,
         `Tanggal : ${dateStr}`,
+        separator,
         `Nama    : ${name}`,
         `WhatsApp: ${contact}`,
         `Tujuan  : ${receiptRecipient}`,
