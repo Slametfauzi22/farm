@@ -119,11 +119,11 @@ function buildReceiptMessage() {
             `${index + 1}. ${item.name}`,
             `   Varian : ${item.variant}`,
             `   Qty    : ${item.quantity} x ${rupiah.format(item.price)}`,
+            ...(notes ? [`Catatan  : ${notes}`] : []),
             `   Jumlah : ${rupiah.format(item.price * item.quantity)}`
         ]),
         separator,
         `Subtotal : ${rupiah.format(total)}`,
-        ...(notes ? [`Catatan  : ${notes}`] : []),
         separator,
         "Mohon konfirmasi dan total akhir. Terima kasih."
     ].join("\n");
