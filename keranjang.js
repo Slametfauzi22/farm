@@ -119,8 +119,8 @@ function buildReceiptMessage() {
             `${index + 1}. ${item.name}`,
             `   Varian : ${item.variant}`,
             `   Qty    : ${item.quantity} x ${rupiah.format(item.price)}`,
-            ...(notes ? [`Catatan  : ${notes}`] : []),
-            `   Jumlah : ${rupiah.format(item.price * item.quantity)}`
+            `   Jumlah : ${rupiah.format(item.price * item.quantity)}`,
+             ...(notes ? [`Catatan  : ${notes}`] : [])
         ]),
         separator,
         `Subtotal : ${rupiah.format(total)}`,
