@@ -56,6 +56,7 @@
         <button class="filter-button" type="button" data-category="Makanan" aria-pressed="false">Makanan</button>
         <button class="filter-button" type="button" data-category="Minuman" aria-pressed="false">Minuman</button>
         <button class="filter-button" type="button" data-category="Senpi" aria-pressed="false">Senpi</button>
+         <button class="filter-button" type="button" data-category="siput" aria-pressed="false">seafood</button>
       </div>
       <div class="product-grid" id="product-grid" aria-live="polite"></div>
       <p class="empty-state" id="products-empty" hidden>Belum ada produk pada kategori ini.</p>
@@ -183,6 +184,45 @@
           { "id": "100-ekor", "label": "biasa", "price": 30000 }
         ]
       },
+      {
+        "id": "cumi",
+        "name": "cumi",
+        "category": "siput",
+        "description": "Harga per Kg·  tanyakan stok",
+        "image": "cumi.jpg",
+        "imageAlt": "Cumi-cumi segar",
+        "variants": [
+          { "id": "sepasang", "label": "1 Kg", "price": 20000 }
+        ]
+      },
+      {
+        "id": "olahan cumi",
+        "name": "Olahan cumi",
+        "category": "Makanan",
+        "description": "Harga per kantong ·  tanyakan stok ke amin terlebih dahulu",
+        "image": "cumi balado.jpg",
+        "imageAlt": "Olahan cumi segar",
+        "variants": [
+          { "id": "sepasang", "label": "cumi balado", "price": 15000 },
+          { "id": "100-ekor", "label": "cumi asam manis", "price": 18000 },
+          { "id": "1-ekor", "label": "cumi saus tiram", "price": 20000 },
+          { "id": "10-ekor", "label": "cumi saus padang", "price": 13000 },
+          { "id": "0-ekor", "label": "cumi saus lada hitam", "price": 13000 },
+          { "id": "ekor", "label": "cumi saus mentega", "price": 15000 },
+          { "id": "ekor", "label": "cumi saus tauco", "price": 15000 }
+        ]
+      },
+      {
+        "id": "sotong",
+        "name": "sothong",
+        "category": "siput",
+        "description": "Harga per Kg·  tanyakan stok",
+        "image": "sotong.jpg",
+        "imageAlt": "Sotong segar",
+        "variants": [
+          { "id": "sepasang", "label": "1 Kg", "price": 28000 }
+        ]
+      },
     {
         "id": "molase dan em4",
         "name": "Molase dan Em4",
@@ -205,6 +245,26 @@
         "imageAlt": "Roti bakar dengan aneka rasa yang sangat disukai",
         "variants": [
           { "id": "coklat", "label": "1 Kg", "price": 30000 }
+        ]
+      },
+      {
+        "id": "sothong",
+        "name": "olahan sothong",
+        "category": "Makanan",
+        "description": "Harga per kantong ·  harga belum diupdate dengan benar",
+        "image": "olahan sotong.jpg",
+        "imageAlt": "Sotong segar",
+        "variants": [
+          { "id": "sepasang", "label": "Deep-Fried Battered Squid", "price": 14000 },
+          { "id": "100-ekor", "label": "Grilled Cuttlefish with Oyster Sauce", "price": 15000 },
+          { "id": "1-ekor", "label": "Cuttlefish in Padang-Style Sauce", "price": 13000 },
+          { "id": "10-ekor", "label": "Squid Cooked in Its Own Ink", "price": 14000 },
+          { "id": "0-ekor", "label": "Cuttlefish with Sambal Matah", "price": 18000 },
+          { "id": "ekor", "label": "Spicy Cooked Cuttlefish", "price": 14000 },
+          { "id": "ekor", "label": "Stir-fried Cuttlefish with Garlic", "price": 15000 },
+          { "id": "ekor", "label": "Coconut Milk Sauce Squid", "price": 15000 },
+          { "id": "ekor", "label": "Cuttlefish in Tomato Sauce", "price": 15000 },
+          { "id": "ekor", "label": "Stir-fried Water Spinach with Cuttlefish", "price": 15000 }
         ]
       },
       {
@@ -303,6 +363,37 @@
         "imageAlt": "bahan sayuran",
         "variants": [
           { "id": "500-g", "label": "1 ikat", "price": 10000 }
+        ]
+      },
+      {
+        "id": "urang",
+        "name": "urang",
+        "category": "siput",
+        "description": "harga per kg ·  ready stok",
+        "image": "urang.jpg",
+        "imageAlt": "bahan sayuran",
+        "variants": [
+          { "id": "500-g", "label": "1 Kg", "price": 28000 }
+        ]
+      },
+      {
+        "id": "olahan urang",
+        "name": "olahan urang",
+        "category": "Makanan",
+        "description": "harga perkantong · harga belum diupdate",
+        "image": "olahan urang.jpg",
+        "imageAlt": "bahan sayuran",
+        "variants": [
+          { "id": "500-g", "label": "Padang sauce prawns", "price": 13000 },
+          { "id": "1", "label": "Shrimp in rendang sauce", "price": 15000 },
+          { "id": "2", "label": "Shrimp spaghetti", "price": 17000 },
+          { "id": "3", "label": "Crispy battered fried shrimp", "price": 13000 },
+          { "id": "4", "label": "Sweet and sour shrimp", "price": 15000 },
+          { "id": "5", "label": "Shrimp cooked with basil", "price": 20000 },
+          { "id": "6", "label": "Spicy and sweet stir-fried shrimp with chili sauce", "price": 18000 },
+          { "id": "7", "label": "Shrimp in spicy chili sauce with stink beans (petai)", "price": 18000 },
+          { "id": "8", "label": "Shrimp in oyster sauce", "price": 15000 },
+          { "id": "9", "label": "Shrimp cooked with oyster sauce", "price": 18000 }
         ]
       },
       {
